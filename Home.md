@@ -15,7 +15,7 @@ However, you must follow the additional procedure and coding rules below.
 4. Add `require_relative './src/hoge.rb'` to `/app/src.rb`.
 5. Add `Fuga.new` to `$OBJS` in `src.rb`.
 
-# Coding rules
+## Coding rules
 
 We define our coding rules in `.rubocop.yml`.  
 So, please install [RuboCop](https://rubocop.readthedocs.io/), and check your code by it.
