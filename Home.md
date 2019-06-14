@@ -1,6 +1,13 @@
 Welcome to the Gokabot wiki!
 
-# How to add new function
+# How to update
+
+Gokabot is OSS, so you can join in our development.
+
+You can make new function of BOT.  
+However, you must follow the additional procedure and coding rules below.
+
+## How to add new function
 
 1. Create new file `/app/src/hoge.rb`.
 2. Implement class `Fuga` in `hoge.rb`.
