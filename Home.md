@@ -9,13 +9,22 @@ However, you must follow the additional procedure and coding rules below.
 
 ## How to add new function
 
+### Flow
+
+1. Fork this repository.
+2. Coding (See next section).
+3. Send Pull Request.
+4. We merge your request.
+
+#### Coding
+
 1. Create new file `/app/src/hoge.rb`.
 2. Implement class `Fuga` in `hoge.rb`.
 3. Implement instance method `answer(*msg_data)` in class `Fuga`.
 4. Add `require_relative './src/hoge.rb'` to `/app/src.rb`.
 5. Add `Fuga.new` to `$OBJS` in `src.rb`.
 
-## Coding rules
+#### Coding rules
 
 We define our coding rules in `.rubocop.yml`.  
 So, please install [RuboCop](https://rubocop.readthedocs.io/), and check your code by it.
