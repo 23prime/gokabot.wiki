@@ -14,7 +14,7 @@ However, you must follow the additional procedure and coding rules below.
 1. Fork this repository.
 2. Coding (See next section).
 3. Send Pull Request.
-4. We merge your request.
+4. If your request is admitted, we merge it.
 
 #### Coding
 
@@ -23,6 +23,8 @@ However, you must follow the additional procedure and coding rules below.
 3. Implement instance method `answer(*msg_data)` in class `Fuga`.
 4. Add `require_relative './src/hoge.rb'` to `/app/src.rb`.
 5. Add `Fuga.new` to `$OBJS` in `src.rb`.
+
+:warning: If you want to use DB, please contact me.
 
 #### Coding rules
 
